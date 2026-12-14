@@ -19,7 +19,7 @@ This repository holds the practice notebooks for the *Generative Models* course.
 | Week | Topic | Notebook |
 |---|---|---|
 | 1 | Prerequisite review: answers to the knowledge check, ML/DL refresher, PyTorch training loop on MNIST | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rusKham/generative-models-2026/blob/main/Practice/Week_01_Prerequisite_Review/Week01_Practice_Prerequisite_Review.ipynb) |
-| 2 | Autoencoder and Variational Autoencoder (VAE) on MNIST / Fashion-MNIST | coming soon |
+| 2 | Autoencoder and Variational Autoencoder (VAE) on MNIST / Fashion-MNIST | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rusKham/generative-models-2026/blob/main/Practice/Week_02_Autoencoders_VAE/Week02_Practice_Autoencoders_VAE.ipynb) |
 | 3 | DCGAN: training a GAN, mode collapse | coming soon |
 | 4 | Conditional GAN; evaluating generative models with FID | coming soon |
 | 5 | Denoising diffusion (DDPM) from scratch | coming soon |
